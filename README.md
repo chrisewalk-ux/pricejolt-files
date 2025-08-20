@@ -2,7 +2,7 @@
 
 [PriceJolt.io](https://pricejolt.io) is an **AI-powered shopping assistant** that helps you instantly compare prices across **Amazon, Walmart, and BestBuy**.  
 
-Just type in a plain English search (like *“cheapest gaming laptop under $1000”*) and PriceJolt finds the lowest price in real time.  
+Just type in a plain English search (like *“cheapest gaming laptop under $1000”*) and PriceJolt finds the lowest price in real time. It’s also a great way to check the **best deals Amazon Prime** has versus Walmart and BestBuy.  
 
 ---
 
